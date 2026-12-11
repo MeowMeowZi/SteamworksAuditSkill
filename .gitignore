@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Exported Steamworks private data & temporary reports
+*.csv
+*.png
+*.jpg
+*_audit.md
+*_report.md
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
